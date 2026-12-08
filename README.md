@@ -1,47 +1,60 @@
+# 👋 Hi, I'm Tim Pham!
 
-<h3 align="center">💻 Languages & Technologies</h3>
+I'm a **Software Engineer at the U.S. Air Force**, with 4 years of experience in full-stack development. I enjoy building scalable applications, solving complex problems, exploring AI technologies, and turning ideas into real-world products.
 
-<p align="center">
-  <img title="HTML5" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img title="CSS3" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img title="JavaScript" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img title="TypeScript" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  <img title="Java" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-  <img title="Python" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img title="C#" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
-</p>
+I'm passionate about coding, practicing problem-solving challenges on **[NeetCode](https://neetcode.io/)**, and building side projects independently or with the help of AI coding assistants like **GitHub Copilot, Claude Code, and ChatGPT**.
 
-<h3 align="center">⚛️ Frameworks & Development</h3>
+## 🚀 What I'm Building
 
-<p align="center">
-  <img title="React" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-  <img title="Angular" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" />
-  <img title="Node.js" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
-  <img title="Spring Boot" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
-  <img title="Express.js" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" />
-  <img title="Docker" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
-  <img title="Tailwind CSS" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
-</p>
+### 🛒 AnythingDoor – DoorDash Clone
+A full-stack food delivery platform designed to connect customers, restaurants, and drivers.
 
-<h3 align="center">🗄️ Databases & Tools</h3>
+- **Customers:** Discover nearby restaurants, explore menus, place orders, and track deliveries.
+- **Restaurant Owners:** Build and manage their own online stores with administrative support.
+- **Drivers:** Manage deliveries and update order statuses.
+- **Admin:** Oversee platform operations, users, restaurants, and orders.
+- **AI Agents:** Explore intelligent assistants to automate workflows and improve the user experience.
 
-<p align="center">
-  <img title="MongoDB" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" />
-  <img title="MySQL" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
-  <img title="PostgreSQL" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
-  <img title="Git" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img title="GitHub" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
-  <img title="VS Code" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
-</p>
+### 🧠 Local RAG AI Assistant
+An AI-powered document assistant that allows users to upload documents, ask questions, and receive context-aware answers based on the information in their files.
 
-<h3 align="center">🌐 Connect With Me</h3>
+- Document processing and intelligent text extraction.
+- Semantic search and retrieval using vector databases.
+- Context-aware responses powered by local LLMs.
+- Private, locally hosted AI workflows.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/thuong-pham-14442b221/" target="_blank">
-    <img title="LinkedIn" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://timphamvn33.github.io/React_Portfolio/" target="_blank">
-    <img title="Portfolio" width="40" src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" />
-  </a>
-</p>
+### 🤖 MailOrchestra – AI Agent Platform *(Currently Building)*
+An AI-powered personal assistant designed to make everyday tasks smarter and easier.
+
+My vision is to build multiple specialized AI agents that work together to help users manage their daily lives.
+
+Planned capabilities include:
+- **Email Intelligence:** Organize, categorize, and analyze emails.
+- **Bill Management:** Identify payment reminders, track due dates, and notify users before payments are due.
+- **Financial Assistant:** Help users understand spending, recurring bills, and financial information.
+- **Smart Automation:** Connect multiple AI agents to automate repetitive tasks and workflows.
+
+I'm continuously expanding this project with new capabilities to make AI agents more useful, intelligent, and practical in everyday life.
+
+## 💡 My Interests
+
+- Full-Stack Software Engineering
+- Artificial Intelligence & AI Agents
+- Retrieval-Augmented Generation (RAG)
+- Model Context Protocol (MCP)
+- Large Language Models (LLMs)
+- Data Structures & Algorithms (NeetCode)
+- System Design & Software Architecture
+- Building products and solving real-world problems
+
+## 🤝 Let's Connect!
+
+I'm always excited to connect with developers, engineers, and innovators. Whether you're looking for someone to collaborate on a side project, contribute to an existing team, or build something from scratch, I'd love to hear from you!
+
+I'm always eager to learn, share ideas, contribute, and bring value to the team and the products we build together.
+
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/thuong-pham-14442b221/)
+- **Portfolio:** [Explore my projects](https://timphamvn33.github.io/React_Portfolio/)
+- **Email:** [timphamvn33@gmail.com](mailto:timphamvn33@gmail.com)
+
+**Let's build something meaningful together! 🚀**
