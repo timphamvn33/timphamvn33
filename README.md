@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Tim Pham!
+# 👋 Hi, I'm Thuong Pham!
 
 I'm a **Software Engineer at the U.S. Air Force**, with 4 years of experience in full-stack development. I enjoy building scalable applications, solving complex problems, exploring AI technologies, and turning ideas into real-world products.
 
